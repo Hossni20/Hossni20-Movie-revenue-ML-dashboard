@@ -1,0 +1,68 @@
+=========================================
+      K-MEANS MOVIE CLUSTERING REPORT    
+=========================================
+
+Total Movies per Cluster:
+-------------------------
+Cluster 0: 1170 movies
+Cluster 1: 1506 movies
+Cluster 2: 103 movies
+Cluster 3: 450 movies
+
+=========================================
+
+--- SAMPLE OF MOVIES IN CLUSTER 0 ---
+          original_title    budget   revenue
+                シン・ゴジラ  15000000  77000000
+The Fast and the Furious  38000000 207283925
+                     Ali 107000000  87713825
+    The Spanish Prisoner  10000000  13835130
+              金陵十三釵  94000000  95311434
+        The Lovely Bones  65000000  93525586
+         The Interpreter  80000000 162944923
+                Spy Game  92000000 143049560
+     Conan the Barbarian  20000000  79114085
+          Cinderella Man  88000000 108539911
+
+
+--- SAMPLE OF MOVIES IN CLUSTER 1 ---
+             original_title    budget   revenue
+                    G-Force 150000000 292817841
+            Mars Needs Moms 150000000  38992758
+                    Beowulf  70000000 195735876
+     Fun with Dick and Jane 100000000 202026112
+             Happy Feet Two 130000000 150406466
+              Puss in Boots 130000000 554987477
+                   Dinosaur 127500000 354248063
+            Stuart Little 2 120000000 169956806
+            How Do You Know 120000000  48668907
+Astérix aux Jeux Olympiques  97250400 132900000
+
+
+--- SAMPLE OF MOVIES IN CLUSTER 2 ---
+                            original_title    budget    revenue
+                                    Avatar 237000000 2787965087
+  Pirates of the Caribbean: At World's End 300000000  961000000
+                                   Spectre 245000000  880674609
+                     The Dark Knight Rises 250000000 1084939099
+                              Spider-Man 3 258000000  890871626
+                   Avengers: Age of Ultron 280000000 1405403694
+    Harry Potter and the Half-Blood Prince 250000000  933959197
+        Batman v Superman: Dawn of Justice 250000000  873260194
+Pirates of the Caribbean: Dead Man's Chest 200000000 1065659812
+                              Man of Steel 225000000  662845518
+
+
+--- SAMPLE OF MOVIES IN CLUSTER 3 ---
+                          original_title    budget   revenue
+                             John Carter 260000000 284139100
+                                 Tangled 260000000 591794936
+                        Superman Returns 270000000 391081192
+                       Quantum of Solace 200000000 586090727
+                         The Lone Ranger 255000000  89289910
+The Chronicles of Narnia: Prince Caspian 225000000 419651413
+                          Men in Black 3 225000000 624026776
+                              Robin Hood 200000000 310669540
+                      The Golden Compass 180000000 372234864
+                               King Kong 207000000 550000000
+

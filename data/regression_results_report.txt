@@ -1,0 +1,30 @@
+=========================================
+      RANDOM FOREST REGRESSION REPORT    
+=========================================
+
+MODEL ACCURACY METRICS:
+-------------------------
+R-squared (Accuracy Score): 0.71
+Root Mean Squared Error:   $120,431,214.46
+
+=========================================
+
+--- SAMPLE: ACTUAL VS PREDICTED REVENUE ---
+                                                     Movie Actual Revenue Predicted Revenue
+                         Big Mommas: Like Father, Like Son    $83,615,414       $73,190,531
+                                                Contraband    $63,100,000       $86,200,690
+                                        The Woman in Black   $127,730,736      $124,967,172
+                                  The Island of Dr. Moreau    $49,627,779       $38,657,457
+                                              The Departed   $289,847,354      $554,337,934
+                            Ice Age: Dawn of the Dinosaurs   $886,686,817      $332,087,263
+The Assassination of Jesse James by the Coward Robert Ford    $14,711,793      $137,972,346
+                                            Batman & Robin   $238,207,122      $218,160,232
+                            Maze Runner: The Scorch Trials   $311,256,926      $289,209,049
+                                               ハウルの動く城   $234,710,455      $120,369,042
+                                               The Funeral     $1,227,324       $20,428,135
+                                         Little Black Book    $22,034,832       $36,910,834
+                                              Barry Lyndon    $20,000,000      $121,825,983
+                               A Walk Among the Tombstones    $53,181,600       $79,585,566
+                                                  Infamous     $1,151,330       $17,321,438
+
+=========================================
